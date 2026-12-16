@@ -20,3 +20,20 @@ A fresh installation starts blank. Client details, time entries and invoices are
 ## Feedback
 
 [Report a bug or suggest an improvement](https://github.com/whosurbuddha03/senses-time-tracker/issues). Include your app version, Windows version and the steps to reproduce. Please leave out real client information, invoices and backups.
+
+
+## Screenshots
+
+These screenshots show fictional demo data.
+
+### Dashboard and reports
+
+<img width="1080" alt="Senses dashboard with fictional client work and time totals" src="https://github.com/user-attachments/assets/f1c4db26-10ed-4127-bae7-8e29a7aac357" />
+
+### Time tracker
+
+<img width="1080" alt="Time tracker with its floating timer and manual-entry controls" src="https://github.com/user-attachments/assets/fb2f6a49-c5a1-4176-b7ed-24a249b5254b" />
+
+### Branded invoice example
+
+<img width="620" alt="Fictional North Jetty Studio invoice, marked not payable" src="https://github.com/user-attachments/assets/a8325727-30ad-4ab6-8628-2b6f21555d4b" />
